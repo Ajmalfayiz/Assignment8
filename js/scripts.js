@@ -9,7 +9,7 @@ const rowBox = document.getElementById('row-box');
 // })
 
 function addTask() {
-    if (inputBox.value === '') {
+    if (inputBox.value.trim() === '') {
         document.getElementById('input-boxError').textContent = "Input text required"
 
     }

@@ -97,7 +97,8 @@ ul li.checked {
 }
 
 ul li.checked::before {
-    background-image: url("images/checked.png");
+    /* background-image: url("/images/checked.png"); */
+background-color: #ff5945;    
 
 }
 
