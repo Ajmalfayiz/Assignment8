@@ -7,16 +7,14 @@
 
 .container {
     width: 100%;
-    min-height: 100vh;
-    /* note */
+    min-height: 100vh; /* note */
     background: linear-gradient(135deg, #153677, #4e085f);
     padding: 10px;
 }
 
 .todo-app {
     width: 100%;
-    max-width: 540px;
-    /* note */
+    max-width: 540px; /* note */
     background: #fff;
     margin: 100px auto 20px;
     padding: 40px 30px 70px;
@@ -46,12 +44,12 @@
 }
 
 input {
-    flex: 1;
-    /* note */
+    width: 100%;
+    flex: 1;  /* note */
     border: none;
     outline: none;
     background: transparent;
-    padding: 10px;
+    padding: 5px;
 }
 
 button {
@@ -69,24 +67,20 @@ ul li {
     list-style: none;
     font-size: 17px;
     padding: 12px 8px 12px 50px;
-    user-select: none;
-    /* note */
+    user-select: none; /* note */
     cursor: pointer;
     position: relative
 }
 
 ul li::before {
-    content: '';
-    /* note */
+    content: ''; /* note */
     position: absolute;
     height: 28px;
     width: 28px;
     border-radius: 50%;
-    background-image: url(/images/unchecked.png);
-    background-size: cover;
-    /* note */
-    background-position: center;
-    /* note */
+    background-image: url("/images/unchecked.png");
+    background-size: cover;  /* note */
+    background-position: center;  /* note */
     top: 12px;
     left: 8px;
 }
@@ -97,8 +91,8 @@ ul li.checked {
 }
 
 ul li.checked::before {
-    /* background-image: url("/images/checked.png"); */
-background-color: #ff5945;    
+    background-image: url("/images/checked.png");
+    background-color: #ff5945;
 
 }
 
@@ -110,7 +104,7 @@ background-color: #ff5945;
 
 }
 
-ul li span{
+ul li span {
     position: absolute;
     right: 0;
     top: 5px;
@@ -123,7 +117,7 @@ ul li span{
     border-radius: 50%;
 }
 
-ul li span:hover{
+ul li span:hover {
     background: #edeef0;
 
 }
